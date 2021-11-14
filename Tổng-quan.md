@@ -32,7 +32,7 @@ Welcome to the OOP---TETRIS-GAME wiki!
 * ran out of space
 
 ## Yêu cầu của project
-1. 
+1. Basic: 
 * start the game
 * get a random falling shape every x second
 * rotate the shape
