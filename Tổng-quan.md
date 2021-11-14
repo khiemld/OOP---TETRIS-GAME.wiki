@@ -44,3 +44,4 @@ Welcome to the OOP---TETRIS-GAME wiki!
 * recognize when the player has lost the game (ran out of space)
 2. Có chức năng chọn đô khó theo level 0-5 ( tham khảo bên ngoài để xác định độ khó khi choi với máy)
 3. Thêm chức năng choi từ xa (login vào máy đang mở và chơi từ xa qua Internet ( nếu kịp thời gian)
+4. Thêm tính năng nghe nhạc khi đang chơi ( them tính năng music trên Menu) ví dụ bấm vào Music thì xuất hiện Panel(panel này chỉ là demo, các bạn phải chinh lai) và có thể them nhạc (playlist) để nghe
